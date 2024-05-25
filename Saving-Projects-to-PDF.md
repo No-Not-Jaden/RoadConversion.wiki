@@ -1,4 +1,4 @@
-This guide shows how to save projects using the Print Organizer tool.
+This guide shows how to save projects with multiple pages using the Print Organizer tool.
 # [1] Draw rectangles around each page to be printed
 There are multiple ways to do this, but I prefer to use the rectangle tool to draw a rectangle slightly bigger than what I want on a page. Whatever is inside this shape will be added to the page. Leaving some space between the edges makes it look better.
 
