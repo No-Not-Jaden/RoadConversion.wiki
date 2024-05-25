@@ -54,7 +54,7 @@ At the end, it should look like this:
 
 ![Export Report](https://github.com/No-Not-Jaden/RoadConversion/assets/62413473/d42f3587-c6b8-4245-93d1-26793c99f456)
 
-## Using the Program
+## [2] Using the Program
 * Navigate to the downloaded files
 
 ![File List](https://github.com/No-Not-Jaden/RoadConversion/assets/62413473/b91209eb-4566-4efa-9a84-df21d0104b4d)
