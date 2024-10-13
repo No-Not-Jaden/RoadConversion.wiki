@@ -23,7 +23,7 @@ Open the print styles tool. If you already have created a print style before, yo
 When you are done, hit save in the top left. If you want to use this same print style in future projects, select `File>Export XML`. You can import the saved file next time instead of doing this step.
 
 # [3] Create Pages
-Open the Print Organizer tool and select "Add files to Set". In the newly opened window, select "Add" and find the DGN file you want to print with. Next, select the print style you just created and hit "OK". You should see all of your pages appear in the Print Organizer window. Preview them by selecting the magnifying glass.
+Open the Print Organizer tool and select `File>Add Files to Set`. In the newly opened window, select "Add" and find the DGN file you want to print with. Next, select the print style you just created and hit "OK". You should see all of your pages appear in the Print Organizer window. Preview them by selecting the magnifying glass.
 
 # [4] Printing
 Select the folder above all of your pages in Print Organizer. Then select the print option. You may have to set up the Printer Driver Configuration. I'm using the default Bently PDF printer driver that was located in `C:\Program Files\Bentley\MicroStation 2023\MicroStation\Default\pltcfg\pdf.pltcfg`
