@@ -9,7 +9,7 @@ Next, create a level to add to this rectangle. In this example, I'm using the `P
 Now that we have a template, the rectangle can be copied over to the other parts that you want to print. For an easy way to align them: select the rectangle with element selection and activate the copy tool. This will allow you to select a position within your page as the origin of the copy. Because all of my pages have the same frame, I select the corner of the frame, and when I'm pasting the rectangle on other pages, I select the same corner. That way everything is centered the same on the page.
 
 # [2] Create a Print Style
-Open the print styles tool and create a new print style. There are many options you can play around with, but these are the important ones:
+Open the print styles tool. If you already have created a print style before, you can import it with File>Import, otherwise create a new print style. There are many options you can play around with, but these are the important ones:
 * `Main> Print area:` Fence
 
 ![Main Print Style](https://github.com/No-Not-Jaden/RoadConversion/assets/62413473/5feb8c68-8182-48c8-91af-3e9511775868)
