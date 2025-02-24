@@ -64,8 +64,11 @@ After you have all of your print styles formatted, you can close out of the Prin
 # Troubleshooting
 The cause of most problems is the print style being difficult. 
 ## Loss of Detail / Line Weights Become Thick
-Make sure you have the correct print driver selected. Sometimes the default print driver will not be the Bently PDF printer driver which can cause unwanted results. You can also try changing your paper size to be bigger. It should be ANSI D. The print style usually controls this, but sometimes it can get overridden, so you should check in the print organizer window by double clicking on an added file to view its settings.
+Make sure you have the correct print driver selected. Sometimes the default print driver will not be the Bently PDF printer driver which can change the paper size. It should be ANSI D. The print style usually controls this, but sometimes it can get overridden, so you should check in the print organizer window by double clicking on an added file to view its settings.
 ## Pages Not Showing Up in Print Organizer
 Try using a different view in your print style. You'll have to redo steps 3 and 4 if you change any print style settings.
 ## Contents Are Not Sized Correctly
 Try changing your units and size in the print style layout or change your paper size.
+## Microstation freezes while rendering pages
+This happens in certain files for some reason, and I’m not sure the cause of it. The way I’ve gotten around this so far is to copy a file that works, add the file I want to print as a reference, copy all the maps over, and print it from there.
+
